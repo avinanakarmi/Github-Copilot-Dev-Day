@@ -41,7 +41,7 @@ git show commit-hash
 
 ## ✅ How to Win
 
-Submit your combined key to an officer before the workshop ends!
+Submit your combined key before the workshop ends!
 
 ---
 
