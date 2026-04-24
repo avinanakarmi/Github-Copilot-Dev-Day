@@ -77,14 +77,6 @@ All tracks follow this workflow:
 
 ---
 
-## 🎁 Prizes
-
-All students who successfully merge a pull request to the main repository will receive **exclusive NJIT WICS swag**! 
-
-An officer will verify your submission after merging your PR.
-
----
-
 ## 🤔 Need Help?
 
 - Check the README in your chosen track for detailed instructions
@@ -115,5 +107,3 @@ git branch -a
 ---
 
 **Happy coding! 💻**
-
-*NJIT Women in Computer Science*
