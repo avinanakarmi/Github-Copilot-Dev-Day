@@ -11,12 +11,12 @@ Welcome to the NJIT WICS GitHub Workshop! Whether you're new to Git or looking t
 
 Build your GitHub profile and connect with other NJIT students! Create your own profile card in our social wall and learn the basics of forking, cloning, and making pull requests.
 
+**Relevant Folder:** [Github-Copilot-Dev-Day/participants](https://github.com/avinanakarmi/Github-Copilot-Dev-Day/tree/main/participants)
+
 **What you'll learn:**
 - Creating and editing files on GitHub
 - Basic Git workflow (fork → clone → commit → push → PR)
 - Collaborating on open-source projects
-
-**Time:** ~15 minutes
 
 ---
 
@@ -25,13 +25,13 @@ Build your GitHub profile and connect with other NJIT students! Create your own 
 
 Put your Git detective skills to the test! Hunt for hidden keys scattered across commit history, branches, and code comments. Combine them and submit your answer to an officer for a prize!
 
+**Relevant Folder:** [Github-Copilot-Dev-Day/tracks/intermediate](https://github.com/avinanakarmi/Github-Copilot-Dev-Day/tree/main/tracks/intermediate)
+
 **What you'll learn:**
 - Navigating commit history with `git log`
 - Switching between branches with `git checkout`
 - Reading and understanding code comments
 - Advanced Git exploration techniques
-
-**Time:** ~30 minutes
 
 ---
 
@@ -40,12 +40,12 @@ Put your Git detective skills to the test! Hunt for hidden keys scattered across
 
 Use GitHub Copilot to complete broken code and finish an NJIT-themed story! Harness AI-powered suggestions to create something hilarious and unique.
 
+**Relevant Folder:** [Github-Copilot-Dev-Day/tracks/intermediate](https://github.com/avinanakarmi/Github-Copilot-Dev-Day/tree/main/tracks/creative)
+
 **What you'll learn:**
 - Leveraging GitHub Copilot for code completion
 - Working with Git while using AI tools
 - Creative problem-solving with code
-
-**Time:** ~20 minutes
 
 ---
 
